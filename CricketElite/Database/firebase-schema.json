@@ -1,0 +1,129 @@
+{
+  "users": {
+    "{userId}": {
+      "displayName": "string",
+      "email": "string",
+      "createdAt": "timestamp",
+      "lastLogin": "timestamp",
+      "mmr": "number",
+      "coins": "number",
+      "gems": "number",
+      "seasonXp": "number",
+      "seasonLevel": "number",
+      "clanId": "string|null",
+      "platform": "android|ios",
+      "isPremium": "boolean"
+    }
+  },
+  "career": {
+    "{userId}": {
+      "playerId": "string",
+      "displayName": "string",
+      "nationality": "string",
+      "tier": "local|district|state|domestic|international",
+      "battingSkill": "number",
+      "bowlingSkill": "number",
+      "fieldingSkill": "number",
+      "fitness": "number",
+      "isInjured": "boolean",
+      "injuryDaysRemaining": "number",
+      "socialMediaFollowers": "number",
+      "sponsorshipDeals": "number",
+      "isCaptain": "boolean",
+      "matchesPlayed": "number",
+      "runsScored": "number",
+      "wicketsTaken": "number",
+      "season": "number"
+    }
+  },
+  "matches": {
+    "{matchId}": {
+      "mode": "string",
+      "format": "t20|odi|test|superover",
+      "teamA": "string",
+      "teamB": "string",
+      "scoreA": "number",
+      "scoreB": "number",
+      "winner": "string",
+      "stadiumId": "string",
+      "duration": "number",
+      "createdAt": "timestamp",
+      "isRanked": "boolean",
+      "replayUrl": "string|null"
+    }
+  },
+  "leaderboards": {
+    "global": {
+      "{userId}": {
+        "displayName": "string",
+        "mmr": "number",
+        "wins": "number",
+        "losses": "number",
+        "rank": "number"
+      }
+    },
+    "seasonal": {
+      "{seasonId}": {
+        "{userId}": {
+          "displayName": "string",
+          "seasonXp": "number",
+          "rank": "number"
+        }
+      }
+    }
+  },
+  "clans": {
+    "{clanId}": {
+      "name": "string",
+      "ownerId": "string",
+      "memberCount": "number",
+      "clanMmr": "number",
+      "createdAt": "timestamp",
+      "members": {
+        "{userId}": {
+          "role": "owner|admin|member",
+          "joinedAt": "timestamp"
+        }
+      }
+    }
+  },
+  "tournaments": {
+    "{tournamentId}": {
+      "name": "string",
+      "format": "string",
+      "maxTeams": "number",
+      "status": "registration|active|completed",
+      "startDate": "timestamp",
+      "bracket": "object",
+      "participants": ["userId"]
+    }
+  },
+  "playerCards": {
+    "{userId}": {
+      "cards": {
+        "{cardId}": {
+          "playerName": "string",
+          "rarity": "common|rare|epic|legendary",
+          "batting": "number",
+          "bowling": "number",
+          "acquiredAt": "timestamp"
+        }
+      }
+    }
+  },
+  "dailyRewards": {
+    "{userId}": {
+      "lastClaimDate": "string",
+      "streak": "number"
+    }
+  },
+  "analytics": {
+    "{userId}": {
+      "sessionsPlayed": "number",
+      "totalMatches": "number",
+      "avgSessionMinutes": "number",
+      "favoriteMode": "string",
+      "retentionDay": "number"
+    }
+  }
+}
